@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 561 197">
+<defs>
+ <linearGradient id="milk" x2="0" y2="1"><stop stop-color="#fff9db"/><stop offset=".16" stop-color="white"/><stop offset=".67" stop-color="#fff"/><stop offset=".68" stop-color="#e3f5ff"/><stop offset="1" stop-color="#a1d6ff"/></linearGradient>
+ <linearGradient id="butter" x2="0" y2="1"><stop stop-color="#fffacc"/><stop offset=".17" stop-color="#fff38a"/><stop offset=".32" stop-color="#ffe944"/><stop offset=".62" stop-color="#ffdf25"/><stop offset=".63" stop-color="#ffc415"/><stop offset="1" stop-color="#ff9314"/></linearGradient>
+ <path id="a" fill-rule="evenodd" d="M13 9 Q60 9 99 3 L107 21 L70 25 L68 34 H115 V53 H82 Q91 63 119 68 L111 87 L102 85 L102 119 L15 119 L15 84 L6 87 L-1 69 Q24 64 37 53 H3 V34 H46 L47 26 L17 27Z M42 71 H78 L59 56Z M36 88 V102 H81 V88Z"/>
+ <path id="b" fill-rule="evenodd" d="M3 9 H64 V28 H39 L26 47 L45 45 L41 36 L57 31 L72 59 L54 65 L52 60 L47 61 V71 H65 V89 H47 V98 L69 95 V112 L3 121 L1 102 L26 100 V89 H7 V71 H26 V63 L5 65 L1 48 L8 45 L18 28 H3Z M73 20 H90 V87 H73Z M96 5 H117 V106 Q117 120 104 120 H81 L76 99 H93 Q96 99 96 96Z"/>
+ <path id="c" fill-rule="evenodd" d="M10 6 H108 V47 H10Z M31 17 V22 H87 V17Z M31 31 V36 H87 V31Z M0 51 H118 V66 H62 V71 H113 Q111 90 102 101 L120 106 L112 123 Q94 118 88 113 L72 123 L62 111 V122 H44 V115 L3 119 L1 104 L8 103 V66 H0Z M26 66 V71 H44 V66Z M26 81 V86 H44 V81Z M26 96 V102 L44 101 V96Z M62 86 V107 L75 101 L66 90 L77 86Z M81 86 L89 94 L95 86Z"/>
+ <path id="d" fill-rule="evenodd" d="M14 16 Q62 14 102 2 L115 22 L40 33 V41 H120 V61 H39 Q38 99 20 122 L-1 107 Q14 91 14 53Z M44 68 H113 V120 H44Z M63 87 V102 H94 V87Z"/>
+ <g id="white"><use xlink:href="#a" transform="translate(0 0) rotate(-5 56 60)"/><use xlink:href="#b" transform="translate(123 8) rotate(2 60 60) scale(.97 .95)"/></g>
+ <g id="gold"><use xlink:href="#c" transform="translate(245 6) rotate(-2 60 60) scale(.99 .99)"/><use xlink:href="#d" transform="translate(368 0) rotate(4 60 60) scale(1.04 1.04)"/></g>
+ <g id="full"><use xlink:href="#white"/><use xlink:href="#gold"/></g>
+ <path id="flash" d="M0 -15 Q2 -2 13 0 Q2 2 0 15 Q-2 2 -13 0 Q-2 -2 0 -15Z"/>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(42 20) skewX(-7)">
+ <path d="M-4 45L486 38L489 95L382 123L25 113Z" fill="#231653"/>
+ <use xlink:href="#full" transform="translate(0,16)" stroke="#241650" fill="#241650" stroke-width="25"/>
+ <use xlink:href="#full" stroke="#241650" fill="#241650" stroke-width="25"/>
+ <use xlink:href="#full" transform="translate(0,13)" stroke="#7041dc" fill="#7041dc" stroke-width="10"/>
+ <use xlink:href="#full" transform="translate(0,5)" stroke="#211445" fill="#211445" stroke-width="11"/>
+ <use xlink:href="#full" stroke="#211445" fill="#211445" stroke-width="9"/>
+ <use xlink:href="#white" stroke="#4f90e0" fill="#4f90e0" stroke-width="2.8" y="4"/>
+ <use xlink:href="#gold" stroke="#fd6620" fill="#fd6620" stroke-width="2.8" y="4"/>
+ <use xlink:href="#white" stroke="#fcffff" fill="url(#milk)" stroke-width="2.4"/>
+ <use xlink:href="#gold" stroke="#fff4a3" fill="url(#butter)" stroke-width="2.4"/>
+ <path d="M267 15 L307 14 M389 19 L423 15 M420 74 L451 76" fill="none" stroke="#fffdf2" stroke-width="4"/>
+ <use xlink:href="#flash" transform="translate(77,10) scale(.91)" fill="#fff"/>
+ <use xlink:href="#flash" transform="translate(336,54) scale(.92)" fill="white"/>
+ <use xlink:href="#flash" transform="translate(464,95) scale(.68)" fill="white"/>
+</g>
+<path d="M13 35L2 22L23 27L20 11L37 30Z" fill="#ffdf2e" stroke="#23164c" stroke-width="4"/>
+<path d="M514 135L540 126L533 143L553 146L514 166Z" stroke="#25174d" stroke-width="6" fill="#ffce19"/>
+</g></svg>

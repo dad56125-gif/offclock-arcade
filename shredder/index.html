@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+ <meta name="theme-color" content="#171612">
+ <meta name="description" content="狼性集团人力资源部急聘。六十秒决定三十八个人的明天，顺便决定自己的。原创职场讽刺节奏游戏。">
+ <title>简历粉碎机 · 狼性集团</title>
+ <link rel="icon" href="art/mark.svg" type="image/svg+xml">
+ <link rel="preload" href="art/night-shift.webp" as="image">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg id="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <defs>
+  <symbol id="i-brand" viewBox="0 0 60 60"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M1 1 22 14H38L59 1 56 30 45 29 30 58 15 29 4 30ZM9 13 19 20 11 22ZM51 13 41 20 49 22ZM12 24 26 27 27 34ZM48 24 34 27 33 34ZM27 46H33L30 50Z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3ZM16 8Q20 12 16 16M19 5Q26 12 19 19"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3ZM17 9L23 15M17 15L23 9"/></symbol>
+  <symbol id="i-full" viewBox="0 0 24 24"><path d="M9 3H3V9M15 3H21V9M3 15V21H9M15 21H21V15"/></symbol>
+  <symbol id="i-small" viewBox="0 0 24 24"><path d="M3 9H9V3M21 9H15V3M9 21V15H3M15 21V15H21"/></symbol>
+  <symbol id="i-triangle" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4 2L22 12 4 22Z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C10 4 5 4 2 4V19Q8 18 12 21Q16 18 22 19V4Q16 3 12 6ZM12 6V21"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M2 4H22V9H2ZM4 9V21H20V9M9 13H15"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4H10V20H5ZM14 4H19V20H14Z"/></symbol>
+  <symbol id="i-enter" viewBox="0 0 24 24"><path d="M21 5V14H3M8 9L3 14 8 19"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path stroke-width="4" d="M3 12L9 18 21 5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12 13 20"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path d="M9 2H15M12 6V2M19 7L21 5M12 10V14L16 16"/><circle cx="12" cy="14" r="8.5"/></symbol>
+  <symbol id="i-shred" viewBox="0 0 28 28"><path d="M6 12V3H22V12M3 18V12H25V18M6 18H22M7 18V26M12 18V23M17 18V26M22 18V24M10 7H18"/></symbol>
+  <symbol id="i-pass" viewBox="0 0 28 28"><path d="M23 22V25H3V3H22V9M9 14L15 20 26 9"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M5 10H19V21H5ZM8 10V7A4 4 0 1 1 16 7V10M12 14V17"/></symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24"><path d="M3 10A9 9 0 1 1 4 17M3 4V11H10"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M2 12 12 3 22 12M5 10V21H19V10M10 21V15H14V21"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2V7Q2 12 7 12M18 5H22V7Q22 12 17 12M12 15V20M8 21H16"/></symbol>
+ </defs>
+</svg>
+<main id="cabinet" aria-label="简历粉碎机">
+ <section id="home" class="scene home">
+  <div class="cover-ink"></div>
+  <div class="cover-art">
+   <i class="power"></i><i class="spark lens1"></i><i class="spark lens2"></i>
+  </div>
+  <canvas id="drift" aria-hidden="true"></canvas>
+  <div class="logotype">
+   <svg class="icon"><use href="#i-brand"/></svg>
+   <div><b>狼性集团</b><small>WOLF GROUP</small></div>
+  </div>
+  <div class="home-body">
+   <h1><img src="art/masthead.svg" alt="简历粉碎机" draggable="false"><span class="urgent"><i>★</i>急聘<i>★</i></span></h1>
+   <p class="slogan">人才是我们最宝贵的<span>耗材</span>。</p>
+   <button class="big start" data-do="start"><svg class="icon"><use href="#i-triangle"/></svg><b>打卡上班</b><kbd>ENTER <svg class="icon"><use href="#i-enter"/></svg></kbd><i class="shine"></i></button>
+   <div class="menu">
+    <button data-do="manual"><svg class="icon"><use href="#i-book"/></svg>操作手册</button>
+    <i></i>
+    <button data-do="archive"><svg class="icon"><use href="#i-box"/></svg>结局档案 <span id="found">0/4</span></button>
+   </div>
+  </div>
+  <div class="best" id="best" hidden></div>
+ </section>
+ <section id="floor" class="scene floor" hidden>
+  <div class="plant"><div class="call"></div></div>
+  <header class="metrics">
+   <div class="stat shift-stat"><svg class="icon"><use href="#i-clock"/></svg><span id="time">60</span><small>秒</small></div>
+   <div class="stat points"><small>绩效</small><b id="score">0</b></div>
+   <div class="stat hits"><small>连击</small><b id="combo">×0</b></div>
+  </header>
+  <section class="order" id="order">
+   <div class="order-line"><b id="orderLabel">上级指令</b><span id="sectionNum"></span><span id="saying"></span></div>
+   <h2 id="directive"></h2>
+   <div class="order-deadline"><div id="changeBar"></div></div>
+   <div class="wheel" id="wheel"><div><b id="counter">10</b><small id="switchLabel">秒后变更</small></div></div>
+  </section>
+  <div class="belt">
+   <div class="track"></div><div class="guide top-bar"></div><div class="guide base-bar"></div>
+   <div class="chevrons" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+  <div class="queue" id="queue"><div id="next"></div><b id="nextLabel">下一份</b></div>
+  <div id="receipt" class="receipt"></div>
+  <section class="training" id="training" hidden></section>
+  <div class="output" id="output"></div>
+  <div class="scan" id="scan"><div id="current"></div></div>
+  <div class="mouth" id="mouth">
+   <div class="slot"><i></i></div>
+   <div class="console"><i class="bolt"></i><i class="led"></i><div class="timing"><div class="lane"><i class="target"></i><i id="fill"></i><i id="needle"></i></div><div class="ticks"></div></div><i class="bolt"></i></div>
+   <div id="rhythm">指针进入金区 · 踩点加分</div>
+  </div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="controls">
+   <button id="reject" data-do="reject" class="lever red"><kbd>A</kbd><b>粉碎</b><svg class="icon"><use href="#i-shred"/></svg></button>
+   <button id="accept" data-do="accept" class="lever yellow"><kbd>D</kbd><b>放行</b><svg class="icon"><use href="#i-pass"/></svg></button>
+  </div>
+  <button id="skip" data-do="skip" hidden>跳过教学 <svg class="icon"><use href="#i-arrow"/></svg></button>
+  <div id="countIn" hidden></div>
+ </section>
+ <section id="result" class="scene result" hidden></section>
+ <div class="tools">
+  <button id="audio" class="square" data-do="audio" aria-label="关闭声音" title="声音 M"><svg class="icon"><use href="#i-sound"/></svg></button>
+  <button id="full" class="square" data-do="full" aria-label="全屏" title="全屏 F"><svg class="icon"><use href="#i-full"/></svg></button>
+  <button id="pause" hidden class="square" data-do="pause" aria-label="暂停" title="暂停 Esc"><svg class="icon"><use href="#i-pause"/></svg></button>
+ </div>
+ <div id="shade" hidden>
+  <section id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"></section>
+ </div>
+ <div id="notice" role="status" aria-live="polite" hidden></div>
+</main>
+<script src="people.js"></script>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
